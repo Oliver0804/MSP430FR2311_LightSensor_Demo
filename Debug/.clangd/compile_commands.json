@@ -1,0 +1,117 @@
+[
+   {
+      "directory" : "/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/Debug",
+      "command"   : "clang++ -I\"/Applications/ti/ccs2020/ccs/ccs_base/msp430/include\" -I\"/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo\" -I\"/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/driverlib/MSP430FR2xx_4xx\" -I\"/Applications/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include\" -D__MSP430FR2311__ -xc",
+      "file"      : "/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/driverlib/MSP430FR2xx_4xx/adc.c"
+   },
+   {
+      "directory" : "/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/Debug",
+      "command"   : "clang++ -I\"/Applications/ti/ccs2020/ccs/ccs_base/msp430/include\" -I\"/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo\" -I\"/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/driverlib/MSP430FR2xx_4xx\" -I\"/Applications/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include\" -D__MSP430FR2311__ -xc",
+      "file"      : "/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/driverlib/MSP430FR2xx_4xx/crc.c"
+   },
+   {
+      "directory" : "/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/Debug",
+      "command"   : "clang++ -I\"/Applications/ti/ccs2020/ccs/ccs_base/msp430/include\" -I\"/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo\" -I\"/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/driverlib/MSP430FR2xx_4xx\" -I\"/Applications/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include\" -D__MSP430FR2311__ -xc",
+      "file"      : "/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/driverlib/MSP430FR2xx_4xx/cs.c"
+   },
+   {
+      "directory" : "/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/Debug",
+      "command"   : "clang++ -I\"/Applications/ti/ccs2020/ccs/ccs_base/msp430/include\" -I\"/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo\" -I\"/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/driverlib/MSP430FR2xx_4xx\" -I\"/Applications/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include\" -D__MSP430FR2311__ -xc",
+      "file"      : "/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/driverlib/MSP430FR2xx_4xx/ecomp.c"
+   },
+   {
+      "directory" : "/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/Debug",
+      "command"   : "clang++ -I\"/Applications/ti/ccs2020/ccs/ccs_base/msp430/include\" -I\"/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo\" -I\"/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/driverlib/MSP430FR2xx_4xx\" -I\"/Applications/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include\" -D__MSP430FR2311__ -xc",
+      "file"      : "/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/driverlib/MSP430FR2xx_4xx/eusci_a_spi.c"
+   },
+   {
+      "directory" : "/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/Debug",
+      "command"   : "clang++ -I\"/Applications/ti/ccs2020/ccs/ccs_base/msp430/include\" -I\"/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo\" -I\"/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/driverlib/MSP430FR2xx_4xx\" -I\"/Applications/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include\" -D__MSP430FR2311__ -xc",
+      "file"      : "/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/driverlib/MSP430FR2xx_4xx/eusci_a_uart.c"
+   },
+   {
+      "directory" : "/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/Debug",
+      "command"   : "clang++ -I\"/Applications/ti/ccs2020/ccs/ccs_base/msp430/include\" -I\"/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo\" -I\"/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/driverlib/MSP430FR2xx_4xx\" -I\"/Applications/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include\" -D__MSP430FR2311__ -xc",
+      "file"      : "/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/driverlib/MSP430FR2xx_4xx/eusci_b_i2c.c"
+   },
+   {
+      "directory" : "/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/Debug",
+      "command"   : "clang++ -I\"/Applications/ti/ccs2020/ccs/ccs_base/msp430/include\" -I\"/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo\" -I\"/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/driverlib/MSP430FR2xx_4xx\" -I\"/Applications/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include\" -D__MSP430FR2311__ -xc",
+      "file"      : "/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/driverlib/MSP430FR2xx_4xx/eusci_b_spi.c"
+   },
+   {
+      "directory" : "/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/Debug",
+      "command"   : "clang++ -I\"/Applications/ti/ccs2020/ccs/ccs_base/msp430/include\" -I\"/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo\" -I\"/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/driverlib/MSP430FR2xx_4xx\" -I\"/Applications/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include\" -D__MSP430FR2311__ -xc",
+      "file"      : "/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/driverlib/MSP430FR2xx_4xx/framctl.c"
+   },
+   {
+      "directory" : "/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/Debug",
+      "command"   : "clang++ -I\"/Applications/ti/ccs2020/ccs/ccs_base/msp430/include\" -I\"/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo\" -I\"/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/driverlib/MSP430FR2xx_4xx\" -I\"/Applications/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include\" -D__MSP430FR2311__ -xc",
+      "file"      : "/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/driverlib/MSP430FR2xx_4xx/gpio.c"
+   },
+   {
+      "directory" : "/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/Debug",
+      "command"   : "clang++ -I\"/Applications/ti/ccs2020/ccs/ccs_base/msp430/include\" -I\"/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo\" -I\"/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/driverlib/MSP430FR2xx_4xx\" -I\"/Applications/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include\" -D__MSP430FR2311__ -xc",
+      "file"      : "/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/driverlib/MSP430FR2xx_4xx/lcd_e.c"
+   },
+   {
+      "directory" : "/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/Debug",
+      "command"   : "clang++ -I\"/Applications/ti/ccs2020/ccs/ccs_base/msp430/include\" -I\"/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo\" -I\"/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/driverlib/MSP430FR2xx_4xx\" -I\"/Applications/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include\" -D__MSP430FR2311__ -xc",
+      "file"      : "/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/driverlib/MSP430FR2xx_4xx/mpy32.c"
+   },
+   {
+      "directory" : "/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/Debug",
+      "command"   : "clang++ -I\"/Applications/ti/ccs2020/ccs/ccs_base/msp430/include\" -I\"/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo\" -I\"/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/driverlib/MSP430FR2xx_4xx\" -I\"/Applications/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include\" -D__MSP430FR2311__ -xc",
+      "file"      : "/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/driverlib/MSP430FR2xx_4xx/pmm.c"
+   },
+   {
+      "directory" : "/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/Debug",
+      "command"   : "clang++ -I\"/Applications/ti/ccs2020/ccs/ccs_base/msp430/include\" -I\"/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo\" -I\"/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/driverlib/MSP430FR2xx_4xx\" -I\"/Applications/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include\" -D__MSP430FR2311__ -xc",
+      "file"      : "/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/driverlib/MSP430FR2xx_4xx/rtc.c"
+   },
+   {
+      "directory" : "/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/Debug",
+      "command"   : "clang++ -I\"/Applications/ti/ccs2020/ccs/ccs_base/msp430/include\" -I\"/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo\" -I\"/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/driverlib/MSP430FR2xx_4xx\" -I\"/Applications/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include\" -D__MSP430FR2311__ -xc",
+      "file"      : "/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/driverlib/MSP430FR2xx_4xx/sac.c"
+   },
+   {
+      "directory" : "/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/Debug",
+      "command"   : "clang++ -I\"/Applications/ti/ccs2020/ccs/ccs_base/msp430/include\" -I\"/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo\" -I\"/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/driverlib/MSP430FR2xx_4xx\" -I\"/Applications/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include\" -D__MSP430FR2311__ -xc",
+      "file"      : "/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/driverlib/MSP430FR2xx_4xx/sfr.c"
+   },
+   {
+      "directory" : "/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/Debug",
+      "command"   : "clang++ -I\"/Applications/ti/ccs2020/ccs/ccs_base/msp430/include\" -I\"/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo\" -I\"/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/driverlib/MSP430FR2xx_4xx\" -I\"/Applications/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include\" -D__MSP430FR2311__ -xc",
+      "file"      : "/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/driverlib/MSP430FR2xx_4xx/sysctl.c"
+   },
+   {
+      "directory" : "/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/Debug",
+      "command"   : "clang++ -I\"/Applications/ti/ccs2020/ccs/ccs_base/msp430/include\" -I\"/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo\" -I\"/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/driverlib/MSP430FR2xx_4xx\" -I\"/Applications/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include\" -D__MSP430FR2311__ -xc",
+      "file"      : "/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/driverlib/MSP430FR2xx_4xx/timer_a.c"
+   },
+   {
+      "directory" : "/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/Debug",
+      "command"   : "clang++ -I\"/Applications/ti/ccs2020/ccs/ccs_base/msp430/include\" -I\"/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo\" -I\"/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/driverlib/MSP430FR2xx_4xx\" -I\"/Applications/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include\" -D__MSP430FR2311__ -xc",
+      "file"      : "/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/driverlib/MSP430FR2xx_4xx/timer_b.c"
+   },
+   {
+      "directory" : "/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/Debug",
+      "command"   : "clang++ -I\"/Applications/ti/ccs2020/ccs/ccs_base/msp430/include\" -I\"/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo\" -I\"/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/driverlib/MSP430FR2xx_4xx\" -I\"/Applications/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include\" -D__MSP430FR2311__ -xc",
+      "file"      : "/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/driverlib/MSP430FR2xx_4xx/tlv.c"
+   },
+   {
+      "directory" : "/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/Debug",
+      "command"   : "clang++ -I\"/Applications/ti/ccs2020/ccs/ccs_base/msp430/include\" -I\"/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo\" -I\"/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/driverlib/MSP430FR2xx_4xx\" -I\"/Applications/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include\" -D__MSP430FR2311__ -xc",
+      "file"      : "/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/driverlib/MSP430FR2xx_4xx/tri.c"
+   },
+   {
+      "directory" : "/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/Debug",
+      "command"   : "clang++ -I\"/Applications/ti/ccs2020/ccs/ccs_base/msp430/include\" -I\"/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo\" -I\"/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/driverlib/MSP430FR2xx_4xx\" -I\"/Applications/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include\" -D__MSP430FR2311__ -xc",
+      "file"      : "/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/driverlib/MSP430FR2xx_4xx/wdt_a.c"
+   },
+   {
+      "directory" : "/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/Debug",
+      "command"   : "clang++ -I\"/Applications/ti/ccs2020/ccs/ccs_base/msp430/include\" -I\"/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo\" -I\"/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/driverlib/MSP430FR2xx_4xx\" -I\"/Applications/ti/ccs2020/ccs/tools/compiler/ti-cgt-msp430_21.6.1.LTS/include\" -D__MSP430FR2311__ -xc",
+      "file"      : "/Users/oliver/workspace_ccstheia/MSP430FR2311_LightSensor_Demo/main.c"
+   }
+]
